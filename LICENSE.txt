@@ -1,0 +1,14 @@
+OpenWing Flight Simulator
+Copyright (c) 2026 WOAH-KAMRAN. All rights reserved.
+
+You may use this program free of charge for personal, educational and other non-commercial purposes.
+Without written permission you may not:
+- copy it for others, publish it or sell it; please share the download page instead,
+- modify it,
+- reverse engineer, decompile or extract it, except where the law allows this regardless of this licence.
+
+The OpenWing firmware, map data and other third-party parts are not covered by these terms. They keep their own
+licences, listed in THIRD_PARTY.txt.
+
+The program is provided "as is", without warranty of any kind. The author is not liable for any damage arising from its
+use. It is a simulator: do not use its settings or behaviour as proof that a real aircraft is safe to fly.
